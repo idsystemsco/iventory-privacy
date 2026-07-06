@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — ID Systems</title>
+  <style>
+    :root {
+      --bg: #F7F7FB;
+      --surface: #FFFFFF;
+      --text: #18182C;
+      --secondary: #5A5A7A;
+      --accent: #2563EB;
+      --border: #E2E2EE;
+      --tag-bg: #EEF2FF;
+      --tag-text: #2563EB;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D0D1C;
+        --surface: #161628;
+        --text: #EBEBF8;
+        --secondary: #8888AA;
+        --accent: #5B8FF9;
+        --border: #242440;
+        --tag-bg: #1A1E3C;
+        --tag-text: #7BA8FF;
+      }
+    }
+
+    :root[data-theme="light"] {
+      --bg: #F7F7FB;
+      --surface: #FFFFFF;
+      --text: #18182C;
+      --secondary: #5A5A7A;
+      --accent: #2563EB;
+      --border: #E2E2EE;
+      --tag-bg: #EEF2FF;
+      --tag-text: #2563EB;
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0D0D1C;
+      --surface: #161628;
+      --text: #EBEBF8;
+      --secondary: #8888AA;
+      --accent: #5B8FF9;
+      --border: #242440;
+      --tag-bg: #1A1E3C;
+      --tag-text: #7BA8FF;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+
+    header {
+      margin-bottom: 56px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(26px, 4vw, 34px);
+      font-weight: 700;
+      letter-spacing: -.02em;
+      line-height: 1.2;
+      color: var(--text);
+      text-wrap: balance;
+      margin-bottom: 16px;
+    }
+
+    .meta {
+      font-size: 14px;
+      color: var(--secondary);
+    }
+
+    .apps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .app-tag {
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 12px;
+      border-radius: 4px;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      letter-spacing: .02em;
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 650;
+      letter-spacing: -.01em;
+      color: var(--text);
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      color: var(--secondary);
+      margin-bottom: 12px;
+      max-width: 65ch;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    ul li {
+      color: var(--secondary);
+      padding-left: 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 6px;
+      top: 11px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      opacity: .6;
+    }
+
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 6px 6px 0;
+      padding: 16px 20px;
+      margin-top: 16px;
+    }
+
+    .callout p {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--secondary);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="brand">ID Systems Co.</span>
+      <h1>Política de Privacidad</h1>
+      <p class="meta">Última actualización: julio de 2026</p>
+      <div class="apps">
+        <span class="app-tag">Inventario Makarios</span>
+        <span class="app-tag">Makarios POS</span>
+        <span class="app-tag">Yexi POS</span>
+        <span class="app-tag">Yeguada POS</span>
+        <span class="app-tag">BH POS</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Quiénes somos</h2>
+      <p>ID Systems Co. desarrolla y mantiene aplicaciones de gestión para restaurantes y negocios de alimentos en Centroamérica, incluyendo puntos de venta (POS) y control de inventario. Esta política aplica a todas las apps listadas arriba.</p>
+      <p>Si tienes preguntas, contáctanos por WhatsApp: <a href="https://wa.me/50248810078">+502 4881-0078</a></p>
+    </section>
+
+    <section>
+      <h2>2. Datos que recopilamos</h2>
+      <p>Para el funcionamiento de la app recopilamos los siguientes datos personales de los usuarios que acceden al sistema:</p>
+      <ul>
+        <li><strong>Correo electrónico</strong> — usado como credencial de inicio de sesión</li>
+        <li><strong>Nombre</strong> — para identificar al usuario dentro del sistema (empleado, administrador)</li>
+        <li><strong>ID de usuario</strong> — identificador único generado automáticamente para vincular acciones dentro de la app</li>
+      </ul>
+      <p style="margin-top:14px;">También almacenamos datos operativos del negocio: productos, inventario, existencias, pedidos, ventas y configuraciones. Estos datos pertenecen al negocio que usa la app y no constituyen datos personales de sus clientes finales.</p>
+    </section>
+
+    <section>
+      <h2>3. Cómo usamos los datos</h2>
+      <p>Los datos se usan exclusivamente para:</p>
+      <ul>
+        <li>Autenticar a los usuarios y controlar acceso por rol</li>
+        <li>Registrar y sincronizar productos, inventario, pedidos y ventas</li>
+        <li>Permitir la operación del negocio con datos actualizados en la nube</li>
+        <li>Generar reportes internos para el administrador del negocio</li>
+      </ul>
+      <div class="callout">
+        <p>No usamos ningún dato para publicidad, rastreo entre aplicaciones ni perfilado de usuarios.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Proveedores externos</h2>
+      <p>Inventario Makarios utiliza <strong>Firebase</strong> (Google Cloud) como infraestructura de base de datos (Firestore) y autenticación. Los datos se almacenan en servidores seguros administrados por Google LLC bajo su propia política de privacidad y estándares de seguridad.</p>
+      <p>No compartimos datos personales con ningún otro tercero.</p>
+    </section>
+
+    <section>
+      <h2>5. Seguridad</h2>
+      <p>Los datos se transmiten cifrados mediante HTTPS. El acceso a la información se controla mediante reglas de seguridad de Firestore según el rol del usuario. La autenticación se gestiona con Firebase Authentication y las contraseñas nunca se almacenan en texto plano.</p>
+    </section>
+
+    <section>
+      <h2>6. Retención de datos</h2>
+      <p>Los datos se conservan mientras la cuenta del negocio esté activa. Al cancelar el servicio, los datos pueden eliminarse a solicitud enviando un mensaje a nuestro WhatsApp.</p>
+    </section>
+
+    <section>
+      <h2>7. Tus derechos</h2>
+      <p>Puedes solicitar en cualquier momento:</p>
+      <ul>
+        <li>Acceso a los datos asociados a tu cuenta</li>
+        <li>Corrección de datos incorrectos</li>
+        <li>Eliminación de tu cuenta y datos personales</li>
+      </ul>
+      <p style="margin-top:14px;">Escríbenos por WhatsApp a <a href="https://wa.me/50248810078">+502 4881-0078</a> para gestionar cualquier solicitud.</p>
+    </section>
+
+    <section>
+      <h2>8. Cambios a esta política</h2>
+      <p>Podemos actualizar esta política ocasionalmente. La fecha de "Última actualización" en la parte superior refleja la versión vigente. El uso continuado de la app implica aceptación de los cambios.</p>
+    </section>
+
+    <footer>
+      © 2026 ID Systems Co. · <a href="https://wa.me/50248810078">Contacto</a>
+    </footer>
+  </div>
+</body>
+</html>
